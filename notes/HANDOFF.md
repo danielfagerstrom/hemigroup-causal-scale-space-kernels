@@ -49,6 +49,12 @@ version. The post-release steps are done: the hub's pin and `site` block, the so
 
 ## Standing
 
+- **A candidate for a next version, from Paper III** (the author, 2026-12-30; its `adr/0007`,
+  point 7). Paper III proves the representation of one measurement operator as a convolution
+  with a probability measure on the half-line (`MemoryLine.representation` and the lemmas before
+  it in `MemoryLine/Ch02Setting.lean`, on Lean core), by the steps this paper takes for a family
+  with two scales (`lem:convolution-representation`). A next version here could state the lemma
+  for one operator and take the family as a case. Nothing is to be done before one opens.
 - **Version tags are three-part** (`v1.0.0`, `v1.1.0`); the export writes the plain `vX.Y` in its
   own metadata, which the author accepted as cosmetic.
 - **A standing caution, seven instances in chapters 9–11.** What a proof reaches for is an upper
